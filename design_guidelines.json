@@ -1,0 +1,59 @@
+{
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy) modified to Blue & White",
+  "description": "VoyageViagens requires a hybrid travel platform balancing professional e-commerce (like Booking.com) with emotional, immersive travel marketing (like Viagens Abreu). The interface focuses on trust, clarity, and excitement.",
+  "typography": {
+    "headings": "Outfit",
+    "body": "Manrope",
+    "strategy": "Avoid Inter/Roboto. Outfit offers a modern, welcoming geometry for the marketing pages. Manrope provides crisp legibility for complex data (booking catalogs, prices)."
+  },
+  "colors": {
+    "primary": "#003B95",
+    "primary_hover": "#00224F",
+    "secondary": "#0071C2",
+    "accent": "#FFB700",
+    "accent_hover": "#E5A400",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "surface_alt": "#EBF3FF",
+    "text_main": "#1A1A1A",
+    "text_muted": "#595959",
+    "border": "#E5E5E5",
+    "success": "#008234",
+    "error": "#D4111E",
+    "strategy": "Deep marine blue (#003B95) anchors the UI, creating trust. Bright sky blue (#0071C2) handles interactions. Warm amber (#FFB700) is reserved strictly for primary CTAs (Search, Book). Generous use of crisp white background."
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing Philosophy. The layout must feel airy, giving high-quality imagery room to breathe.",
+    "container_padding": "p-6 to p-12 based on screen size",
+    "gap_strategy": "gap-8 for marketing sections, gap-6 for booking catalogs",
+    "border_radius": "rounded-2xl for cards and images, rounded-full for primary action buttons"
+  },
+  "components": {
+    "hero": "Immersive hero image with a dark overlay (bg-black/30) to make the text pop. A prominent floating search bar (Bento style) overlapping the bottom of the hero section.",
+    "cards": "Travel packages use Shadcn Card but customized: rounded-2xl, overflow-hidden, hover:-translate-y-1 hover:shadow-lg transition-all. Image on top, content below.",
+    "buttons": "Shadcn Button. Primary CTA (Search/Book) uses accent color (Amber). Secondary actions use primary color (Blue).",
+    "inputs": "Shadcn Input. rounded-lg, crisp borders, focus:ring-2 focus:ring-secondary/50",
+    "chatbot": "Floating action button in bottom right, triggering a Shadcn dialog/sheet for the AI consultant.",
+    "navigation": "Crystal Glass header (backdrop-blur-xl bg-white/90) if sticky, or solid white with a subtle bottom border. Clear login CTA."
+  },
+  "media": {
+    "hero": "https://images.unsplash.com/photo-1773802352708-ede62ced59bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHw0fHxmYW1pbHklMjBiZWFjaCUyMHJlc29ydCUyMHZhY2F0aW9ufGVufDB8fHx8MTc3NjQwMzUyNHww&ixlib=rb-4.1.0&q=85",
+    "beach_resort": "https://images.unsplash.com/photo-1774663855124-9ede7464f37e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwyfHxmYW1pbHklMjBiZWFjaCUyMHJlc29ydCUyMHZhY2F0aW9ufGVufDB8fHx8MTc3NjQwMzUyNHww&ixlib=rb-4.1.0&q=85",
+    "mountain_hiking": "https://images.unsplash.com/photo-1708597786511-6d65ed5ffc91?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwyfHxjb3VwbGUlMjBtb3VudGFpbiUyMGhpa2luZyUyMGFkdmVudHVyZXxlbnwwfHx8fDE3NzY0MDM1MjR8MA&ixlib=rb-4.1.0&q=85",
+    "european_city": "https://images.unsplash.com/photo-1571931330198-41e33107ade4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwxfHxldXJvcGVhbiUyMGNpdHklMjB0b3VyJTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc3NjQwMzUyNHww&ixlib=rb-4.1.0&q=85",
+    "customer_support": "https://images.unsplash.com/photo-1681993608480-36d3226ecf71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwxfHx0cmF2ZWwlMjBhZ2VuY3klMjBzbWlsaW5nJTIwY3VzdG9tZXIlMjBzdXBwb3J0fGVufDB8fHx8MTc3NjQwMzUyNHww&ixlib=rb-4.1.0&q=85"
+  },
+  "motion_and_interactions": {
+    "hover_states": "Cards lift slightly (-translate-y-1) and cast a shadow-xl. Buttons have a subtle scale effect.",
+    "transitions": "All interactive elements should use transition-all duration-300 ease-in-out.",
+    "staggered_reveals": "For lists of travel packages, use framer-motion to stagger the entrance of the cards."
+  },
+  "icons": "lucide-react",
+  "instructions_to_main_agent": [
+    "Use pure HTML+Tailwind for the landing page structure (hero, overlapping bento boxes) to ensure creative freedom.",
+    "Use Shadcn components for forms, inputs, dialogs, and the chatbot.",
+    "Do NOT use standard purple/teal gradients. Stick to the deep blue, crisp white, and amber accent palette.",
+    "Always apply data-testid to interactive elements."
+  ]
+}

@@ -1,0 +1,1 @@
+export type PaymentMethod = "multicaixa" | "stripe" | "paypal";
